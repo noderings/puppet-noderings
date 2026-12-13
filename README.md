@@ -1,4 +1,4 @@
-# noderings
+# NodeRings module for Puppet and OpenVox
 
 [![License](https://img.shields.io/github/license/noderings/puppet-noderings.svg)](https://github.com/noderings/puppet-noderings/blob/main/LICENSE)
 [![CI](https://github.com/noderings/puppet-noderings/actions/workflows/ci.yml/badge.svg)](https://github.com/noderings/puppet-noderings/actions/workflows/ci.yml)
@@ -309,6 +309,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Related
 
 The [Go SDK](https://github.com/noderings/noderings-go) is the official Go client for the NodeRings API.
+
+## Links
+
+- Website: [noderings.com](https://noderings.com)
+- Docs: [docs.noderings.com](https://docs.noderings.com)
+- Guide: [noderings.com/blog/puppet-vps](https://noderings.com/blog/puppet-vps)
 
 ## License
 
