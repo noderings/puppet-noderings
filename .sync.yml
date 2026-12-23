@@ -1,4 +1,8 @@
 ---
+# lib/puppet_x/noderings/client.rb, compute.rb, dns.rb and firewall.rb are generated
+# copies of the NodeRings API client in the noderings cookbook (libraries/). RuboCop lints
+# them as they are (no exclusion); offenses are fixed in the cookbook source and copied
+# again, never edited here.
 spec/spec_helper.rb:
   facterdb_string_keys: true
   spec_overrides: "require 'spec_helper_local'"
@@ -6,6 +10,14 @@ spec/spec_helper.rb:
   enabled_lint_checks:
     - parameter_documentation
     - parameter_types
+# Development-only files that are not part of the published module.
+.pmtignore:
+  paths:
+    - /Makefile
+    - /AGENTS.md
+    - /CLAUDE.md
+    - /.claude/
+    - /.githooks/
 Gemfile:
   optional:
     ':test':

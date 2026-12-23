@@ -1,0 +1,4 @@
+#!/bin/sh
+# Lint before every push. Enable once with `make hooks`.
+# The full gate, including the unit tests, is `make check`.
+exec make lint

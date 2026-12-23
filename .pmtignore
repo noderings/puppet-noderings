@@ -37,3 +37,8 @@
 /.yardopts
 /Dockerfile
 /HISTORY.md
+/Makefile
+/AGENTS.md
+/CLAUDE.md
+/.claude/
+/.githooks/
